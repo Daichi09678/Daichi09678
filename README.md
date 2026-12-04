@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./assets/marin-banner.jpg" width="100%" alt="Marines Banner" />
+  <img src="./assets/marin-banner.jpg?v=2" width="100%" alt="Marines Banner" />
 </div>
 
-<h1 align="center">Hi, I'm Daichi âœ¨</h1>
+<h1 align="center">Hi, I'm Marines ✨</h1>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -22,7 +22,7 @@
 <h3 align="center">About me</h3>
 
 <div align="center">
-  <img src="./assets/about-me.png" width="100%" alt="About Marines" />
+  <img src="./assets/about-me.png?v=2" width="100%" alt="About Marines" />
 </div>
 
 <br/>
@@ -92,8 +92,8 @@
 <h3 align="center">GitHub stats</h3>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Daichi09678&show_icons=true&include_all_commits=true&bg_color=140E12&title_color=FF3B5C&icon_color=FFD166&text_color=E2E8F0&border_color=6B2737&ring_color=FF3B5C&cache_seconds=3600" alt="Marines's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daichi09678&layout=compact&bg_color=140E12&title_color=FF3B5C&text_color=E2E8F0&border_color=6B2737&cache_seconds=3600" alt="Most Used Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Daichi09678&theme=radical" alt="Marines's GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Daichi09678&theme=radical" alt="Most Used Languages" />
 </div>
 
 <br/>
@@ -105,7 +105,7 @@
 <br/>
 
 <div align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daichi09678&bg_color=140E12&color=FF3B5C&line=FF3B5C&point=FFD166&area=true&hide_border=false&border_color=6B2737" alt="Contribution Graph" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Daichi09678&theme=radical" alt="Contribution Graph" />
 </div>
 
 <br/>
