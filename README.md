@@ -24,7 +24,7 @@
 <h3 align="center">Tech stack</h3>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg?v=2" width="100%" alt="Tech Stack" />
+  <img src="./assets/tech-stack-icons.svg" width="100%" alt="Tech Stack" />
 </p>
 
 <h3 align="center">GitHub stats</h3>
