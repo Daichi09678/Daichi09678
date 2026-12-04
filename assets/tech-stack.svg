@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 178" width="824" height="178" fill="none">
+  <rect x="17" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="27" y="12" width="12" height="12" rx="2.5" fill="#3178C6"/>
+  <text x="45" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">TS</text>
+  <rect x="131" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="141" y="12" width="12" height="12" rx="2.5" fill="#F7DF1E"/>
+  <text x="159" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">JS</text>
+  <rect x="245" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="261,12 266.5,15 266.5,21 261,24 255.5,21 255.5,15" fill="#E34F26"/>
+  <text x="273" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">HTML5</text>
+  <rect x="359" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="375,12 380.5,15 380.5,21 375,24 369.5,21 369.5,15" fill="#1572B6"/>
+  <text x="387" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">CSS3</text>
+  <rect x="473" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="489,12 494.5,15 494.5,21 489,24 483.5,21 483.5,15" fill="#00599C"/>
+  <text x="501" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">C++</text>
+  <rect x="587" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="603,12 608.5,15 608.5,21 603,24 597.5,21 597.5,15" fill="#9B4F96"/>
+  <text x="615" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">C#</text>
+  <rect x="701" y="4" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="717" cy="18" r="6" fill="#3776AB"/>
+  <text x="729" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Python</text>
+  <rect x="17" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="33" cy="53" r="6" fill="#FFFFFF"/>
+  <text x="45" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Next.js</text>
+  <rect x="131" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="147" cy="53" r="5" fill="none" stroke="#61DAFB" stroke-width="1.5"/>
+  <circle cx="147" cy="53" r="1.8" fill="#61DAFB"/>
+  <text x="159" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">React</text>
+  <rect x="245" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="261,47 267,53 261,59 255,53" fill="#06B6D4"/>
+  <text x="273" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Tailwind</text>
+  <rect x="359" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="375,47.5 381,58.5 369,58.5" fill="#FF3B5C"/>
+  <text x="387" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Motion</text>
+  <rect x="473" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="489" cy="53" r="6" fill="#FFD166"/>
+  <text x="501" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Zustand</text>
+  <rect x="587" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="597" y="47" width="12" height="12" rx="2.5" fill="#FFFFFF"/>
+  <text x="615" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">shadcn/ui</text>
+  <rect x="701" y="39" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="717,47.5 723,58.5 711,58.5" fill="#646CFF"/>
+  <text x="729" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Vite</text>
+  <rect x="17" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="33,82 38.5,85 38.5,91 33,94 27.5,91 27.5,85" fill="#5FA04E"/>
+  <text x="45" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Node.js</text>
+  <rect x="131" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="147" cy="88" r="6" fill="#FBF0DF"/>
+  <text x="159" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Bun</text>
+  <rect x="245" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="261,82 267,88 261,94 255,88" fill="#FF3B5C"/>
+  <text x="273" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">ElysiaJS</text>
+  <rect x="359" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="375,82.5 381,93.5 369,93.5" fill="#E36002"/>
+  <text x="387" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Hono</text>
+  <rect x="473" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="483" y="82" width="12" height="12" rx="2.5" fill="#FFFFFF"/>
+  <text x="501" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Express</text>
+  <rect x="587" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="603,82 609,88 603,94 597,88" fill="#E0234E"/>
+  <text x="615" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">NestJS</text>
+  <rect x="701" y="74" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="717" cy="88" r="6" fill="#2596BE"/>
+  <text x="729" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">tRPC</text>
+  <rect x="74" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="90" cy="123" r="6" fill="#4169E1"/>
+  <text x="102" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">PostgreSQL</text>
+  <rect x="188" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="204,117 210,123 204,129 198,123" fill="#47A248"/>
+  <text x="216" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">MongoDB</text>
+  <rect x="302" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="312" y="117" width="12" height="12" rx="2.5" fill="#FF4438"/>
+  <text x="330" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Redis</text>
+  <rect x="416" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="432,117.5 438,128.5 426,128.5" fill="#3FCF8E"/>
+  <text x="444" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Supabase</text>
+  <rect x="530" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="546,117.5 552,128.5 540,128.5" fill="#FFFFFF"/>
+  <text x="558" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Prisma</text>
+  <rect x="644" y="109" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="654" y="117" width="12" height="12" rx="2.5" fill="#C5F74F"/>
+  <text x="672" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Drizzle</text>
+  <rect x="17" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="27" y="152" width="12" height="12" rx="2.5" fill="#2496ED"/>
+  <text x="45" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Docker</text>
+  <rect x="131" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="147,152 153,158 147,164 141,158" fill="#F05032"/>
+  <text x="159" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Git</text>
+  <rect x="245" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="261" cy="158" r="6" fill="#FFFFFF"/>
+  <text x="273" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">GitHub</text>
+  <rect x="359" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <polygon points="375,152.5 381,163.5 369,163.5" fill="#FFFFFF"/>
+  <text x="387" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Vercel</text>
+  <rect x="473" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <rect x="483" y="152" width="12" height="12" rx="2.5" fill="#007ACC"/>
+  <text x="501" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">VS Code</text>
+  <rect x="587" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="603" cy="158" r="6" fill="#F24E1E"/>
+  <text x="615" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Figma</text>
+  <rect x="701" y="144" width="106" height="28" rx="4" fill="#1D1318" stroke="#6B2737" stroke-width="1"/>
+  <circle cx="717" cy="158" r="6" fill="#FCC624"/>
+  <text x="729" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Linux</text>
+</svg>

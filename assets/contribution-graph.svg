@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 186" width="824" height="186" fill="none">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FF3B5C" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="822" height="184" rx="10" fill="#140E12" stroke="#6B2737" stroke-width="1.2"/>
+  <text x="22" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FF3B5C">Marines's Contribution Graph</text>
+  <line x1="24" y1="58" x2="800" y2="58" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="24" y1="90" x2="800" y2="90" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="24" y1="122" x2="800" y2="122" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="24" y1="156" x2="800" y2="156" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <path d="M 32 138.36 C 41.05 136.07, 68.2 125.62, 86.29 124.64 C 104.38 123.66, 122.48 135.09, 140.57 132.48 C 158.66 129.87, 176.76 111.57, 194.86 108.96 C 212.96 106.35, 231.04 119.58, 249.14 116.8 C 267.24 114.02, 285.34 94.26, 303.43 92.3 C 321.52 90.34, 339.62 107.16, 357.71 105.04 C 375.8 102.92, 393.9 80.87, 412 79.56 C 430.1 78.25, 448.2 98.83, 466.29 97.2 C 484.39 95.57, 502.48 71.72, 520.57 69.76 C 538.67 67.8, 556.76 86.58, 574.86 85.44 C 592.96 84.3, 611.04 62.25, 629.14 62.9 C 647.24 63.55, 665.33 87.56, 683.43 89.36 C 701.52 91.16, 719.62 77.6, 737.71 73.68 C 755.8 69.76, 782.95 67.15, 792 65.84 L 792 156 L 32 156 Z" fill="url(#areaGrad)"/>
+  <path d="M 32 138.36 C 41.05 136.07, 68.2 125.62, 86.29 124.64 C 104.38 123.66, 122.48 135.09, 140.57 132.48 C 158.66 129.87, 176.76 111.57, 194.86 108.96 C 212.96 106.35, 231.04 119.58, 249.14 116.8 C 267.24 114.02, 285.34 94.26, 303.43 92.3 C 321.52 90.34, 339.62 107.16, 357.71 105.04 C 375.8 102.92, 393.9 80.87, 412 79.56 C 430.1 78.25, 448.2 98.83, 466.29 97.2 C 484.39 95.57, 502.48 71.72, 520.57 69.76 C 538.67 67.8, 556.76 86.58, 574.86 85.44 C 592.96 84.3, 611.04 62.25, 629.14 62.9 C 647.24 63.55, 665.33 87.56, 683.43 89.36 C 701.52 91.16, 719.62 77.6, 737.71 73.68 C 755.8 69.76, 782.95 67.15, 792 65.84" fill="none" stroke="#FF3B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="138.36" r="3.5" fill="#FF8FA3"/>
+  <circle cx="86.29" cy="124.64" r="3.5" fill="#FF8FA3"/>
+  <circle cx="140.57" cy="132.48" r="3.5" fill="#FF8FA3"/>
+  <circle cx="194.86" cy="108.96" r="3.5" fill="#FF8FA3"/>
+  <circle cx="249.14" cy="116.8" r="3.5" fill="#FF8FA3"/>
+  <circle cx="303.43" cy="92.3" r="3.5" fill="#FF8FA3"/>
+  <circle cx="357.71" cy="105.04" r="3.5" fill="#FF8FA3"/>
+  <circle cx="412" cy="79.56" r="3.5" fill="#FF8FA3"/>
+  <circle cx="466.29" cy="97.2" r="3.5" fill="#FF8FA3"/>
+  <circle cx="520.57" cy="69.76" r="3.5" fill="#FF8FA3"/>
+  <circle cx="574.86" cy="85.44" r="3.5" fill="#FF8FA3"/>
+  <circle cx="629.14" cy="62.9" r="3.5" fill="#FF8FA3"/>
+  <circle cx="683.43" cy="89.36" r="3.5" fill="#FF8FA3"/>
+  <circle cx="737.71" cy="73.68" r="3.5" fill="#FF8FA3"/>
+  <circle cx="792" cy="65.84" r="3.5" fill="#FF8FA3"/>
+</svg>

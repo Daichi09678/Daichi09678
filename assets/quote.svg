@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 72" width="720" height="72" fill="none">
+  <rect x="1" y="1" width="718" height="70" rx="10" fill="#140E12" stroke="#6B2737" stroke-width="1.2"/>
+  <text x="360" y="30" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13.5" fill="#E2E8F0">"First, solve the problem. Then, write the code."</text>
+  <text x="360" y="53" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#FF3B5C">— John Johnson</text>
+</svg>
