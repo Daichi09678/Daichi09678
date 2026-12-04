@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="./assets/marin-banner.jpg" width="100%" alt="DAICHI Banner" />
+  <img src="./assets/marin-banner.jpg" width="100%" alt="Marines Banner" />
 </div>
 
-<h1 align="center">Hi, I'm Daichi ✨</h1>
+<h1 align="center">Hi, I'm Daichi âœ¨</h1>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&weight=500&size=16&pause=1200&color=FF7597&background=141218&width=560&height=42&lines=TypeScript+most+days+%E2%9A%A1;Building+fast+APIs+with+Elysia+%26+Bun;Crafting+full-stack+web+apps+with+Next.js" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&weight=500&size=16&pause=1200&color=FF3B5C&background=140E12&width=560&height=42&lines=TypeScript+most+days+%E2%9A%A1;Building+fast+APIs+with+Elysia+%26+Bun;Crafting+full-stack+web+apps+with+Next.js" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Daichi09678"><img src="https://img.shields.io/badge/-GitHub-141218?style=flat-square&logo=github&logoColor=FF7597" alt="GitHub" /></a>
-  <a href="https://discord.com"><img src="https://img.shields.io/badge/-Discord-141218?style=flat-square&logo=discord&logoColor=FF7597" alt="Discord" /></a>
-  <a href="https://instagram.com"><img src="https://img.shields.io/badge/-Instagram-141218?style=flat-square&logo=instagram&logoColor=FF7597" alt="Instagram" /></a>
-  <a href="mailto:emailkamu@gmail.com"><img src="https://img.shields.io/badge/-Email-141218?style=flat-square&logo=gmail&logoColor=FF7597" alt="Email" /></a>
+  <a href="https://github.com/Daichi09678"><img src="https://img.shields.io/badge/-GitHub-140E12?style=flat-square&logo=github&logoColor=FF3B5C" alt="GitHub" /></a>
+  <a href="https://discord.com"><img src="https://img.shields.io/badge/-Discord-140E12?style=flat-square&logo=discord&logoColor=FF3B5C" alt="Discord" /></a>
+  <a href="https://instagram.com"><img src="https://img.shields.io/badge/-Instagram-140E12?style=flat-square&logo=instagram&logoColor=FF3B5C" alt="Instagram" /></a>
+  <a href="mailto:emailkamu@gmail.com"><img src="https://img.shields.io/badge/-Email-140E12?style=flat-square&logo=gmail&logoColor=FF3B5C" alt="Email" /></a>
 </p>
 
 <br/>
@@ -22,7 +22,7 @@
 <h3 align="center">About me</h3>
 
 <div align="center">
-  <img src="./assets/about-me.png" width="100%" alt="About Daichi" />
+  <img src="./assets/about-me.png" width="100%" alt="About Marines" />
 </div>
 
 <br/>
@@ -46,7 +46,7 @@
   <img src="https://img.shields.io/badge/Next.js-16141C?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/React-16141C?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-16141C?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-  <img src="https://img.shields.io/badge/Framer_Motion-16141C?style=for-the-badge&logo=framer&logoColor=FF7597" />
+  <img src="https://img.shields.io/badge/Framer_Motion-16141C?style=for-the-badge&logo=framer&logoColor=FF3B5C" />
   <img src="https://img.shields.io/badge/Zustand-16141C?style=for-the-badge&logo=react&logoColor=FFD166" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-16141C?style=for-the-badge&logo=shadcnui&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Vite-16141C?style=for-the-badge&logo=vite&logoColor=646CFF" />
@@ -56,7 +56,7 @@
   <b>Backend</b><br/><br/>
   <img src="https://img.shields.io/badge/Node.js-16141C?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
   <img src="https://img.shields.io/badge/Bun-16141C?style=for-the-badge&logo=bun&logoColor=FBF0DF" />
-  <img src="https://img.shields.io/badge/ElysiaJS-16141C?style=for-the-badge&logo=bun&logoColor=FF7597" />
+  <img src="https://img.shields.io/badge/ElysiaJS-16141C?style=for-the-badge&logo=bun&logoColor=FF3B5C" />
   <img src="https://img.shields.io/badge/Hono-16141C?style=for-the-badge&logo=hono&logoColor=E36002" />
   <img src="https://img.shields.io/badge/Express-16141C?style=for-the-badge&logo=express&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/NestJS-16141C?style=for-the-badge&logo=nestjs&logoColor=E0234E" />
@@ -92,18 +92,36 @@
 <h3 align="center">GitHub stats</h3>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Daichi09678&show_icons=true&include_all_commits=true&bg_color=141218&title_color=FF7597&icon_color=FFD166&text_color=E2E8F0&border_color=3A2632&ring_color=FF7597&cache_seconds=3600" alt="Daichi's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daichi09678&layout=compact&bg_color=141218&title_color=FF7597&text_color=E2E8F0&border_color=3A2632&cache_seconds=3600" alt="Most Used Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Daichi09678&show_icons=true&include_all_commits=true&bg_color=140E12&title_color=FF3B5C&icon_color=FFD166&text_color=E2E8F0&border_color=6B2737&ring_color=FF3B5C&cache_seconds=3600" alt="Marines's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daichi09678&layout=compact&bg_color=140E12&title_color=FF3B5C&text_color=E2E8F0&border_color=6B2737&cache_seconds=3600" alt="Most Used Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="88%" src="https://streak-stats.demolab.com?user=Daichi09678&hide_border=false&background=141218&border=3A2632&stroke=3A2632&ring=FF7597&fire=FF7597&currStreakLabel=FF7597&sideNums=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8&sideLabels=CBD5E1" alt="GitHub Streak" />
+  <img width="88%" src="https://streak-stats.demolab.com?user=Daichi09678&hide_border=false&background=140E12&border=6B2737&stroke=6B2737&ring=FF3B5C&fire=FF3B5C&currStreakLabel=FF3B5C&sideNums=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8&sideLabels=CBD5E1" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Daichi09678&label=Visits&color=ff7597&style=flat-square" alt="Profile Views" />
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daichi09678&bg_color=140E12&color=FF3B5C&line=FF3B5C&point=FFD166&area=true&hide_border=false&border_color=6B2737" alt="Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="88%" src="https://raw.githubusercontent.com/Daichi09678/Daichi09678/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Daichi09678&label=Visits&color=ff3b5c&style=flat-square" alt="Profile Views" />
 </div>
