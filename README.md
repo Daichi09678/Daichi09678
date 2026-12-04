@@ -22,7 +22,7 @@
 <h3 align="center">About me</h3>
 
 <div align="center">
-  <img src="./assets/about-me.svg" width="100%" alt="About Daichi" />
+  <img src="./assets/about-me.png" width="100%" alt="About Daichi" />
 </div>
 
 <br/>
@@ -99,4 +99,11 @@
 <br/>
 
 <div align="center">
-  <img width="88%" src="
+  <img width="88%" src="https://streak-stats.demolab.com?user=Daichi09678&hide_border=false&background=141218&border=3A2632&stroke=3A2632&ring=FF7597&fire=FF7597&currStreakLabel=FF7597&sideNums=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8&sideLabels=CBD5E1" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Daichi09678&label=Visits&color=ff7597&style=flat-square" alt="Profile Views" />
+</div>
