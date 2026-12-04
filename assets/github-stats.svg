@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 156" width="824" height="156" fill="none">
   <rect x="1" y="1" width="402" height="154" rx="10" fill="#140E12" stroke="#6B2737" stroke-width="1.2"/>
-  <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FF3B5C">Marines's GitHub Stats</text>
+  <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FF3B5C">Marines&apos;s GitHub Stats</text>
   <text x="20" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Total Stars:  0</text>
-  <text x="20" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Total Commits:  90+</text>
+  <text x="20" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Total Commits:  75</text>
   <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Public Repos:  12</text>
   <text x="20" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#CBD5E1">Followers:  15</text>
   <circle cx="338" cy="82" r="32" fill="none" stroke="#26171E" stroke-width="4.5"/>
@@ -11,13 +11,13 @@
 
   <rect x="421" y="1" width="402" height="154" rx="10" fill="#140E12" stroke="#6B2737" stroke-width="1.2"/>
   <text x="442" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FF3B5C">Most Used Languages</text>
-  <text x="442" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">TypeScript  78%</text>
+  <text x="442" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">TypeScript  84%</text>
   <rect x="442" y="65" width="356" height="8" rx="4" fill="#26171E"/>
-  <rect x="442" y="65" width="277.7" height="8" rx="4" fill="#FF3B5C"/>
-  <text x="442" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">C++  11%</text>
+  <rect x="442" y="65" width="299" height="8" rx="4" fill="#FF3B5C"/>
+  <text x="442" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">Python  9%</text>
   <rect x="442" y="99" width="356" height="8" rx="4" fill="#26171E"/>
-  <rect x="442" y="99" width="39.2" height="8" rx="4" fill="#FF3B5C"/>
-  <text x="442" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">Python  11%</text>
+  <rect x="442" y="99" width="32" height="8" rx="4" fill="#FF3B5C"/>
+  <text x="442" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#CBD5E1">JavaScript  7%</text>
   <rect x="442" y="133" width="356" height="8" rx="4" fill="#26171E"/>
-  <rect x="442" y="133" width="39.2" height="8" rx="4" fill="#FF3B5C"/>
+  <rect x="442" y="133" width="24.9" height="8" rx="4" fill="#FF3B5C"/>
 </svg>
