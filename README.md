@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Daichi09678"><img src="./assets/btn-github.svg?v=2" width="118" alt="GitHub" /></a>&nbsp;
-  <a href="https://discord.com/kurumu09782"><img src="./assets/btn-discord.svg?v=2" width="118" alt="Discord" /></a>&nbsp;
+  <a href="https://discord.com/channels/kurumu09782"><img src="./assets/btn-discord.svg?v=2" width="118" alt="Discord" /></a>&nbsp;
   <a href="https://www.instagram.com/urieli797?bqrl=MnR0NjFqbmtxY2dj"><img src="./assets/btn-instagram.svg?v=2" width="118" alt="Instagram" /></a>&nbsp;
   <a href="mailto:amanoyunn5@gmail.com"><img src="./assets/btn-email.svg?v=2" width="118" alt="Email" /></a>
 </p>
